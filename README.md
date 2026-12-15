@@ -88,7 +88,9 @@ A few honest truths about my workflow:
 ### 🌐 Links & Engagement:
 
 [![GitHub](https://img.shields.io/badge/GitHub-Hok--oss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hok-oss)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Heng%20Chhay%20Hok-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heng-chhay-hok-a4bba840b)
 [![Repositories](https://img.shields.io/badge/Repositories-Browse_Work-2563eb?style=for-the-badge&logo=git&logoColor=white)](https://github.com/Hok-oss?tab=repositories)
-[![Issues](https://img.shields.io/badge/Say_Hi-Open_an_Issue-16a34a?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/Hok-oss/Hok-oss/issues/new)
+[![Issues](https://img.shields.io/badge/Say_Hi-Open_an_Issue-16a34a?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/Hok-oss/Hok-oss/issues)
 
 > 💡 **Enjoyed the profile?** Star a repository you find useful, check out my pinned builds below, or open an issue if you want to collaborate on Python, SQL, or data projects!
+> 
