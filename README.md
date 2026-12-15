@@ -7,9 +7,9 @@
   </p>
 
   <p>
-    <a href="https://github.com/Hok-oss?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore_Code-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-    <a href="https://github.com/Hok-oss/Melbourne-Student-Tracker"><img src="https://img.shields.io/badge/Flagship-Melbourne_Student_Tracker-2563eb?style=for-the-badge&logo=python&logoColor=white" alt="Flagship Project" /></a>
-    <a href="https://github.com/Hok-oss/Melbourne-Student-Tracker/issues/new"><img src="https://img.shields.io/badge/Collaborate-Open_an_Issue-16a34a?style=for-the-badge&logo=git&logoColor=white" alt="Collaborate" /></a>
+    <a href="https://github.com/Hok-oss/Hok-oss"><img src="https://img.shields.io/badge/Code-Explore_Repos-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    <a href="https://github.com/Hok-oss/Hok-oss/actions"><img src="https://img.shields.io/badge/CI-GitHub_Actions-2563eb?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" /></a>
+    <a href="https://github.com/Hok-oss/Hok-oss/issues"><img src="https://img.shields.io/badge/Collaborate-Open_an_Issue-16a34a?style=for-the-badge&logo=git&logoColor=white" alt="Collaborate" /></a>
   </p>
 
 </div>
