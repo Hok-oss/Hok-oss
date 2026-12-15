@@ -18,7 +18,9 @@
 
 ### Engineering Overview
 
-<img align="right" width="260" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Developer Graphic" />
+<p align="right">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=800&color=38BDF8&background=0F172A&center=true&vCenter=true&width=270&height=165&lines=%F0%9F%87%A6%F0%9F%87%BA+MELBOURNE%2C+AUSTRALIA;%E2%9C%85+RMIT+Computer+Science;%F0%9F%90%8D+Python+%26+SQL+Systems;%F0%9F%9A%80+2027+Internships+Ready" alt="Melbourne Australia Animated Card" />
+</p>
 
 ```yaml
 developer: Chhay Hok Heng
