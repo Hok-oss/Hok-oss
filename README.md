@@ -12,12 +12,9 @@
   <img src="https://img.shields.io/badge/Focus-Python_%7C_SQL_%7C_Data-0284c7?style=flat-square" alt="Focus" />
   <img src="https://img.shields.io/badge/Status-Open_to_2027_Internships-7c3aed?style=flat-square" alt="Internships" />
 
-  <br /><br />
-
-  <!-- Section Banner: About -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3a8a,100:2563eb&height=55&section=header&text=ABOUT%20ME&fontSize=24&fontColor=ffffff" width="100%" alt="About Me Banner" />
-
 </div>
+
+---
 
 ### 🧑‍💻 About Me:
 
@@ -49,14 +46,7 @@ A few honest truths about my workflow:
 - Shipping practical projects like **Melbourne-Student-Tracker** and **RAVEN**.
 - Exploring **2027 software engineering and data internship** opportunities and open-source collaborations.
 
-<div align="center">
-
-  <br />
-
-  <!-- Section Banner: Technical Skills -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=55&section=header&text=TECHNICAL%20SKILLS&fontSize=24&fontColor=ffffff" width="100%" alt="Technical Skills Banner" />
-
-</div>
+---
 
 ### 🔧 Technical Skills:
 
@@ -93,4 +83,3 @@ A few honest truths about my workflow:
 [![Issues](https://img.shields.io/badge/Say_Hi-Open_an_Issue-16a34a?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/Hok-oss/Hok-oss/issues)
 
 > 💡 **Enjoyed the profile?** Star a repository you find useful, check out my pinned builds below, or open an issue if you want to collaborate on Python, SQL, or data projects!
-> 
