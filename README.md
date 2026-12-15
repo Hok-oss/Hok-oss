@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- Reliable Animated Typing Hero Banner -->
+  <!-- Animated Typing Hero Banner -->
   <a href="https://github.com/Hok-oss">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=55&lines=Hi%2C+I'm+Hok+%F0%9F%91%8B+CS+Student+%40+RMIT+Melbourne;99%25+Caffeine+%7C+1%25+Semicolons;Building+Python+Apps+%26+Bulletproof+SQL" alt="Hok Typing Header" />
   </a>
@@ -22,6 +22,8 @@
 ---
 
 ### `$ whoami`
+
+<img align="right" width="270" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Coding Animation" />
 
 ```yaml
 name: Chhay Hok Heng (Hok)
