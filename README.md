@@ -1,25 +1,24 @@
 <div align="center">
 
-  <!-- Animated Typing SVG Header -->
-  <a href="https://github.com/Hok-oss">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Hok+%F0%9F%91%8B+Computer+Science+%40+RMIT;Building+Python+Apps+%26+SQL+Databases;Turning+Melbourne+Coffee+into+Clean+Code" alt="Typing SVG" />
-  </a>
+  <!-- Sleek Waving Gradient Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=175&section=header&text=Chhay%20Hok%20Heng&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20%40%20RMIT%20%7C%20Python%20%26%20SQL%20Builder%20%7C%20Professional%20Bug%20Creator&descAlignY=60&descSize=15" width="100%" alt="Hok Header Banner" />
 
   <p>
-    <img src="https://img.shields.io/badge/Location-Melbourne%2C%20AU-00008B?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Focus-Python%20%7C%20SQL%20%7C%20Data-2ea44f?style=flat-square" alt="Focus" />
-    <img src="https://komarev.com/ghpvc/?username=Hok-oss&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/Melbourne%2C%20AU-4%20Seasons%20in%201%20Commit-0f172a?style=for-the-badge&logo=googlemaps&logoColor=38bdf8" alt="Melbourne" />
+    <img src="https://img.shields.io/badge/Coffee_to_Code-99.9%25_Uptime-16a34a?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Coffee Uptime" />
+    <img src="https://komarev.com/ghpvc/?username=Hok-oss&label=STALKERS%20/%20VISITORS&color=2563eb&style=for-the-badge" alt="Profile Views" />
   </p>
 
 </div>
 
 ---
 
-### ```\$ whoami```
+### \$ whoami
 
 ```yaml
-name: Chhay Hok Heng (Hok)
-study: Bachelor of Computer Science @ RMIT University
-stack: [Python, SQLite, SQL, Git, GitHub Actions, Excel, Tableau]
-currently_building: Desktop finance & transit tools + automated CI test pipelines
-fun_fact: Myki balance hits \$0.00 exclusively when I am already running late for a tram
+alias: Hok
+degree: Bachelor of Computer Science @ RMIT University (surviving on iced lattes & Stack Overflow)
+superpower: Writing a 200-line Python app to avoid doing a 5-minute task manually
+primary_weapon: Python, SQLite, SQL, Git & GitHub Actions
+arch_nemesis: "IndentationError: unexpected indent" & Myki readers at 8:59 AM
+status: Open to cool projects, internships, and anyone who actually reads READMEs 👀
