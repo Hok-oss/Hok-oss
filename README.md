@@ -1,36 +1,25 @@
-### Hi there, I'm Hok 👋
+<div align="center">
 
-**Computer Science Student & Software Developer**
+  <!-- Animated Typing SVG Header -->
+  <a href="https://github.com/Hok-oss">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Hok+%F0%9F%91%8B+Computer+Science+%40+RMIT;Building+Python+Apps+%26+SQL+Databases;Turning+Melbourne+Coffee+into+Clean+Code" alt="Typing SVG" />
+  </a>
 
-> [!NOTE]
-> Building practical Python desktop apps, clean relational databases, and data dashboards — fueled by Melbourne coffee and `SELECT *` queries 🇦🇺☕
+  <p>
+    <img src="https://img.shields.io/badge/Location-Melbourne%2C%20AU-00008B?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+    <img src="https://img.shields.io/badge/Focus-Python%20%7C%20SQL%20%7C%20Data-2ea44f?style=flat-square" alt="Focus" />
+    <img src="https://komarev.com/ghpvc/?username=Hok-oss&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  </p>
 
-### 🛠️ Tech Stack
+</div>
 
-[![Tech Stack](https://skillicons.dev/icons?i=py,sqlite,mysql,git,github,vscode,apple)](https://skillicons.dev)
+---
 
-<details>
-<summary><b>..also (the fine print)</b></summary>
-<br />
+### ```\$ whoami```
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages & Databases** | Python (`tkinter`, `sqlite3`), SQL, Microsoft Access |
-| **Data & Analytics** | Microsoft Excel, Tableau Public, Desmos |
-| **Workflow & Tools** | Git, GitHub Actions, VS Code, macOS |
-
-</details>
-
-### ⚡ Featured Projects
-
-| Project | Domain | Description |
-| :--- | :--- | :--- |
-| [Melbourne-Student-Tracker](https://github.com/Hok-oss/Melbourne-Student-Tracker) | Desktop App / FinTech | Tracks personal expenses, category budgets, and Myki balances — so I know *exactly* where my money went before payday |
-| **RAVEN Shopping Prototype** | Desktop App / Retail | Relational database-backed shopping prototype built in Python (`tkinter` & `sqlite3`) with zero `DROP TABLE` incidents |
-| **Smart Building Energy Dashboard** | Data Analytics | Interactive Excel energy consumption & renewable energy dashboard turning raw spreadsheets into actual insights |
-
-### 🌱 Currently
-
-- 🎓 Studying **Computer Science** at **RMIT University** in Melbourne
-- 💻 Automating Python unit tests with GitHub Actions (and celebrating every green checkmark)
-- 🤝 Open to collaborating on Python, SQL, and data analytics projects — or debugging why it works on my machine
+```yaml
+name: Chhay Hok Heng (Hok)
+study: Bachelor of Computer Science @ RMIT University
+stack: [Python, SQLite, SQL, Git, GitHub Actions, Excel, Tableau]
+currently_building: Desktop finance & transit tools + automated CI test pipelines
+fun_fact: Myki balance hits \$0.00 exclusively when I am already running late for a tram
